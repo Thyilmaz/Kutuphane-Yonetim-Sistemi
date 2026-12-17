@@ -37,4 +37,9 @@ Bir kütüphanenin kitap kataloğu, fiziksel kopya/envanter takibi, üyelik yön
 1. **Gereksinimler:** Bilgisayarınızda Java JDK (17 veya üzeri) ve JavaFX SDK kurulu olmalıdır.
 2. **Depoyu Klonlayın:**
    ```bash
-   git clone [https://github.com/KULLANICI_ADIN/REPO_ADIN.git](https://github.com/KULLANICI_ADIN/REPO_ADIN.git)
+   git clone [https://github.com/Thyilmaz/Kutuphane-Yonetim-Sistemi.git](https://github.com/Thyilmaz/Kutuphane-Yonetim-Sistemi.git)
+
+   Ekip Üyeleri
+Taha Yılmaz (1240505082) – (https://github.com/Thyilmaz)
+
+Eyüp Ensar Temel (1240505032) – 
